@@ -78,7 +78,7 @@ it locally. Terraform must be on PATH for schema generation.
 Full offline CLI acceptance needs an installed Terraform executable on PATH or
 `TF_ACC_TERRAFORM_PATH`. Without one those cases explicitly skip. Tests never
 download Terraform and need no HexCore credentials. CI tests Go 1.26.10/Terraform
-1.11.4, Go 1.27.3/Terraform 1.16.6, and Go 1.27.3/OpenTofu 1.12.6, including
+1.11.4, Go 1.27.5/Terraform 1.16.6, and Go 1.27.5/OpenTofu 1.12.6, including
 CGO race checks, compiled-provider discovery, no-op plans after apply/import,
 and cleanup isolation. It also verifies
 generated docs, builds VitePress, checks reachable Go vulnerabilities, lints workflows
