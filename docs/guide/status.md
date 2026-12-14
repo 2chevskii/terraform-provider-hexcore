@@ -35,7 +35,7 @@ HexCore acceptance result.
 
 Regression coverage for omitted regions and the observed halted-status variants
 brings the suite to 106 tests/subtests. All passed with CGO race checking on
-Go 1.27.3/OpenTofu 1.12.6, Go 1.27.3/Terraform 1.16.6 and Go 1.26.10/Terraform 1.11.4.
+Go 1.27.5/OpenTofu 1.12.6, Go 1.27.5/Terraform 1.16.6 and Go 1.26.10/Terraform 1.11.4.
 
 ## Live standard VDS verification: 24 October 2026
 
