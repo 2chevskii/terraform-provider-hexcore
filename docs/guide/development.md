@@ -2,9 +2,9 @@
 
 ## Toolchain
 
-- Go 1.26.10 minimum; CI also tests Go 1.27.3.
+- Go 1.26.10 minimum; CI also tests Go 1.27.5.
 - Terraform 1.11 minimum; CI covers 1.11.4 and 1.16.6.
-- OpenTofu 1.12.6 with Go 1.27.3 in the same offline CI matrix.
+- OpenTofu 1.12.6 with Go 1.27.5 in the same offline CI matrix.
 - Node 24.18.0, as pinned in `.node-version`.
 - GCC/Clang and CGO for Go race checks.
 
